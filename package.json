@@ -1,0 +1,14 @@
+{
+  "name": "agents-sync",
+  "version": "1.0.0",
+  "description": "將目錄樹中所有 AGENTS.md 複製為 CLAUDE.md 的 CLI 工具",
+  "type": "module",
+  "bin": {
+    "agents-sync": "./bin/agents-sync.js"
+  },
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "keywords": ["claude", "agents", "cli", "sync"],
+  "license": "MIT"
+}
